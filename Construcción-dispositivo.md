@@ -15,3 +15,23 @@ Para realizar la construcción del dispositivo propuesto se necesitan los siguie
 Para realizar la impresión de las piezas en 3D en el mismo repositorio se tiene una carpeta con todos los [archivos en STL](https://github.com/Mkchom/EyeTracker_usingYolov5/tree/main/STLFiles) para la impresión en cualquier impresora 3D.
 
 ![imagen](https://user-images.githubusercontent.com/26783108/188782004-608efeef-2de8-4438-a05a-283fe5162b5a.png)
+
+Configuraciones recomendadas para la impresión de las piezas:
+* Relleno de al menos 20%
+* Temperatura del extrusor en 200[C]
+* Temperatura de la cama en 60[C]
+* Velocidad 60[mm/s]
+* Soportes en 45 grados
+
+# Preparación cámaras web
+Para la utilización de las cámaras web en este proyecto solo se necesitan la PCB de cada una, razón por la cual cada una se debe quitar todos los tornillos y sacar las PCB's de cada una.
+A la cámara IMILAB se le debe quitar el filtro de luz infrarroja, este filtro se encuentra dentro el lente que protege el sensor de la cámara web. El filtro infrarrojo es la pequeña lamina delgada que se observa en la siguiente imagen.
+
+![imagen](https://user-images.githubusercontent.com/26783108/188783029-310fa29e-4477-421f-b80d-6851ecca2707.png)
+
+Para retirar el filtro infrarrojo, se debe usar una pinza o la punta de un estilete y con mucho cuidado se debe mover la pequeña lamina del lente, evitando movimientos bruscos que puedan romper el filtro.
+
+Una vez retirado el filtro, en su lugar se debe colocar un filtro de luz visible. Se puede utilizar película de 35mm revelada como filtro de luz visible y una vez colocado el filtro de luz visible, se debe atornillar el lente a su lugar.
+
+![imagen](https://user-images.githubusercontent.com/26783108/188783902-7147d579-afc2-4fb6-9f26-5388b420092c.png)
+
