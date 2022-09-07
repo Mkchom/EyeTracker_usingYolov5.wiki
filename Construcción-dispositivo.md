@@ -35,3 +35,9 @@ Una vez retirado el filtro, en su lugar se debe colocar un filtro de luz visible
 
 ![imagen](https://user-images.githubusercontent.com/26783108/188783902-7147d579-afc2-4fb6-9f26-5388b420092c.png)
 
+# Ensamblaje
+Una vez se tiene todas las piezas impresas en 3D, los PCB's de las cámaras web y la se haya retirado el filtro de luz infrarroja se debe en ensamblar el dispositivo de la siguiente manera.
+1. Cortar 7[cm] de la varilla de 2[mm]
+1. Insertar la varilla en un costado de la montura y el otro extremo en el soporte de la cámara del ojo.
+1. En la placa perforada, conectar en serie la resistencia de 330[Ohm], el diodo infrarrojo y el cable USB(cables rojo y blanco).
+
