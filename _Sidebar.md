@@ -1,2 +1,3 @@
 # Como utilizar el dispositivo
-* [Introduccion](https://github.com/Mkchom/EyeTracker_usingYolov5/wiki/Introducci%C3%B3n) 
+* [Introducción](https://github.com/Mkchom/EyeTracker_usingYolov5/wiki/Introducci%C3%B3n) 
+* [Construcción del dispositivo](https://github.com/Mkchom/EyeTracker_usingYolov5/wiki/Construcci%C3%B3n-dispositivo)
