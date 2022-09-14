@@ -7,5 +7,6 @@ get_python_lib; print(get_python_lib())”) \ -D WITH_GSTREAMER=ON \ -D
 BUILD_EXAMPLES=ON`
 1. Contruir el instalador de la version de OpenCV que soporta Gstreamer `sudo make -j$(nproc)`
 1. Instalar la version construida `sudo make install` `sudo ldconfig`
+![imagen](https://user-images.githubusercontent.com/26783108/190046263-f16b117b-9195-45ed-a4cc-340f3d83ecf5.png)
 
-![imagen](https://user-images.githubusercontent.com/26783108/190046158-64b2595e-d577-42c2-b32c-8088806e1ab8.png)
+
