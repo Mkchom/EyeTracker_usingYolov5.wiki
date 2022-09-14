@@ -44,4 +44,13 @@ Una vez se tiene todas las piezas impresas en 3D, los PCB's de las cámaras web 
 1. hacer pasar los cables por los orificios del costado de la montura impresa.
 
 # Configuración de la Raspberry Pi
+La Raspberry Pi es una parte importante del proyecto debido a que cumple el rol de transmisor de video, de las cámaras en el dispositivo. Para que la Raspberry Pi pueda funcionar con el proyecto se deben realizar los siguientes pasos:
+1. Descargar e instalar el [sistema operativo](https://www.raspberrypi.com/software/) en una tarjeta SD, se recomienda instalar la versión Buster.
+1. Iniciar la Raspberry Pi y activar la conexión a través de SSH (`sudo systemctl enable ssh`).
+1. Identificar la IP de la Raspberry Pi.
+1. Instalar Gstreamer y sus dependencias.
+* `sudo apt-get install libgstreamer1.0–0 gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-plugins-ugly
+gstreamer1.0-libav gstreamer1.0-doc gstreamer1.0-tools gstreamer1.0-x gstreamer1.0-alsa gstreamer1.0-gl gstreamer1.0-gtk3 gstreamer1.0-qt5 gstreamer1.0-pulseaudio`
+* `sudo apt install libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev`
+* `sudo apt install gstreamer1.0-tools`
 
