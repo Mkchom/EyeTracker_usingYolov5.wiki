@@ -37,7 +37,11 @@ Una vez retirado el filtro, en su lugar se debe colocar un filtro de luz visible
 
 # Ensamblaje
 Una vez se tiene todas las piezas impresas en 3D, los PCB's de las cámaras web y la se haya retirado el filtro de luz infrarroja se debe en ensamblar el dispositivo de la siguiente manera.
-1. Cortar 7[cm] de la varilla de 2[mm]
+1. Cortar 7[cm] de la varilla de 2[mm] e incrustarla en el orificio derecho o izquierdo del soporte de la cabeza.
 1. Insertar la varilla en un costado de la montura y el otro extremo en el soporte de la cámara del ojo.
 1. En la placa perforada, conectar en serie la resistencia de 330[Ohm], el diodo infrarrojo y el cable USB(cables rojo y blanco).
+1. Colocar las cámaras web (escena y ojo) en los soportes impresos.
+1. hacer pasar los cables por los orificios del costado de la montura impresa.
+
+# Configuración de la Raspberry Pi
 
