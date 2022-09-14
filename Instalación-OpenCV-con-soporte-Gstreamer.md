@@ -1,0 +1,1 @@
+Debido a que el proyecto utiliza el streaming de video a través de Gstreamer, la librería que realiza el procesamiento de imágenes (en este caso OpenCV) debe tener soporte para esta tarea. 
