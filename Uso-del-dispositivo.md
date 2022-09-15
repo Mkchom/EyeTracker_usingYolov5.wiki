@@ -7,6 +7,9 @@ Una vez construido el dispositivo para hacer uso del mismo se puede utilizar la 
 * [Pandas](https://pandas.pydata.org/getting_started.html)
 * [Scikit-learn](https://github.com/scikit-learn/scikit-learn)
 * [pytz](https://pypi.org/project/pytz/)
+
+Una vez instaladas las librerías necesarias, se debe clonar este repositorio para tener el script de la interfaz grafica. Ademas se tiene que descargar el modelo entrenado de [Yolov5](https://drive.google.com/file/d/1euV4BvhVqb7AlNrPxmLPZ9IcMquyA6IM/view?usp=sharing).
+
 # Partes de la interfaz
 ![imagen](https://user-images.githubusercontent.com/26783108/190048483-ebc13e2c-d693-48d7-aa15-8800a72b5b85.png)
 1. Video de la Cámara Web 1 (Ojo)
