@@ -1,4 +1,12 @@
-Una vez construido el dispositivo para hacer uso del mismo se puede utilizar la interfaz grafica diseñada.
+Una vez construido el dispositivo para hacer uso del mismo se puede utilizar la interfaz grafica diseñada, sin embargo antes de esto se deben instalar las siguientes librerías:
+* [PyQt5](https://pypi.org/project/PyQt5/)
+* [OpenCV](https://github.com/opencv/opencv)
+* [Pytorch](https://pytorch.org/)
+* [Yolov5](https://github.com/ultralytics/yolov5)
+* [Numpy](https://numpy.org/install/)
+* [Pandas](https://pandas.pydata.org/getting_started.html)
+* [Scikit-learn](https://github.com/scikit-learn/scikit-learn)
+* [pytz](https://pypi.org/project/pytz/)
 # Partes de la interfaz
 ![imagen](https://user-images.githubusercontent.com/26783108/190048483-ebc13e2c-d693-48d7-aa15-8800a72b5b85.png)
 1. Video de la Cámara Web 1 (Ojo)
